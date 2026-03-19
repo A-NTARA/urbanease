@@ -3,8 +3,17 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+  firebase: {
+    apiKey: "AIzaSyCkCHKEmpnm1QKd9kEF41yyYDfN6eFcO6E",
+    authDomain: "urban-ease-da205.firebaseapp.com",
+    projectId: "urban-ease-da205",
+    storageBucket: "urban-ease-da205.firebasestorage.app",
+    messagingSenderId: "434235596628",
+    appId: "1:434235596628:web:c3f0a01331a29fef6432c1"
+  }
 };
+
 
 /*
  * For easier debugging in development mode, you can import the following file

@@ -1,0 +1,202 @@
+ion-content{
+  --background:#f4f6f8;
+}
+
+.section-title{
+  font-size:12px;
+  font-weight:600;
+  color:#8a8a8a;
+  margin:16px 16px 8px 16px;
+}
+
+.update-card{
+  margin:10px 16px;
+  border-radius:12px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+ion-item{
+  align-items:flex-start;
+}
+
+ion-item ion-icon{
+  font-size:22px;
+  margin-top:15px;
+}
+
+ion-label h2{
+  font-size:15px;
+  font-weight:600;
+}
+
+ion-label p{
+  font-size:13px;
+  color:#666;
+  margin-top:4px;
+}
+
+.time{
+  font-size:11px;
+  color:#888;
+}
+
+.offer-btn{
+  margin-top:8px;
+}
+
+.section-title{
+  font-size:16px;
+  font-weight:600;
+  margin:16px;
+  color:#333;
+}
+
+.service-card{
+  margin:12px 16px;
+  border-radius:12px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.icon-box{
+  width:42px;
+  height:42px;
+  border-radius:10px;
+  background:#dff7ea;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-right:10px;
+}
+
+.icon-box ion-icon{
+  color:#22c55e;
+  font-size:20px;
+  margin-bottom:30%;
+}
+
+.title-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.title-row h2{
+  font-size:15px;
+  font-weight:600;
+}
+
+.time{
+  font-size:12px;
+  color:#777;
+}
+
+ion-label p{
+  font-size:13px;
+  color:#666;
+  margin-top:4px;
+}
+
+.rate-btn{
+  margin-top:8px;
+}
+ion-content{
+  --background:#f4f6f8;
+}
+
+/* Offer banner */
+
+.offer-banner{
+  position:relative;
+  background:#f5f5f5;
+}
+
+.discount-badge{
+  position:absolute;
+  top:10px;
+  right:10px;
+  background:#22c55e;
+  color:white;
+  padding:4px 10px;
+  border-radius:12px;
+  font-size:12px;
+}
+
+.banner-top{
+  background:linear-gradient(90deg,#f59e0b,#fbbf24);
+  padding:20px;
+  text-align:center;
+  color:white;
+}
+
+.title-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.limited{
+  font-size:11px;
+  color:#888;
+}
+
+.bottom-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:10px;
+}
+
+.expiry{
+  font-size:12px;
+  color:#666;
+}
+
+/* refer friend icon */
+
+.icon-box{
+  width:42px;
+  height:42px;
+  background:#dff7ea;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-right:10px;
+  margin-top:15px;
+}
+
+.icon-box ion-icon{
+  color:#22c55e;
+}
+
+/* flash sale */
+
+.flash-header{
+  background:#22c55e;
+  color:white;
+  padding:8px 12px;
+  display:flex;
+  justify-content:space-between;
+  font-size:13px;
+}
+
+.code{
+  font-size:12px;
+  color:#666;
+}
+
+.flash-actions{
+  display:flex;
+  justify-content:flex-end;
+}
+
+/* bonus */
+
+.bonus-card{
+  border-left:4px solid #22c55e;
+}
+
+.time{
+  font-size:11px;
+  color:#888;
+}

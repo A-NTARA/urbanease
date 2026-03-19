@@ -1,0 +1,45 @@
+<ion-content class="content-bg">
+
+  <div class="form-card">
+
+    <div class="top-strip"></div>
+
+    <h2 class="form-title">Service Details</h2>
+
+    <ion-item lines="none" class="input-item">
+      <ion-icon name="construct-outline" slot="start"></ion-icon>
+      <ion-input label="What do you need?" labelPlacement="floating"></ion-input>
+    </ion-item>
+
+    <ion-item lines="none" class="input-item">
+      <ion-icon name="location-outline" slot="start"></ion-icon>
+      <ion-input label="Address" labelPlacement="floating"></ion-input>
+    </ion-item>
+
+    <ion-item lines="none" class="input-item date-item">
+      <ion-icon name="calendar-outline" slot="start"></ion-icon>
+      <ion-datetime-button datetime="date"></ion-datetime-button>
+      <ion-modal keepContentsMounted="true">
+        <ng-template>
+          <ion-datetime id="date"  presentation="date"></ion-datetime>
+        </ng-template>
+      </ion-modal>
+    </ion-item>
+
+    <ion-item lines="none" class="input-item">
+      <ion-icon name="time-outline" slot="start"></ion-icon>
+      <ion-input label="Preferred Time" labelPlacement="floating"></ion-input>
+    </ion-item>
+
+    <ion-item lines="none" class="input-item">
+      <ion-icon name="document-text-outline" slot="start"></ion-icon>
+      <ion-textarea label="Additional Details" labelPlacement="floating"></ion-textarea>
+    </ion-item>
+
+    <ion-button expand="block" class="continue-btn" routerLink="/provider">
+      Continue
+    </ion-button>
+
+  </div>
+
+</ion-content>

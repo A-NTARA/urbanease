@@ -1,0 +1,61 @@
+
+
+<ion-content class="login-content">
+
+  <div class="bg-overlay"></div>
+
+  <div class="login-wrapper">
+
+    <div class="brand">
+      <h1>URBANEASE</h1>
+      <p>All your daily needs at your doorstep</p>
+    </div>
+
+    <ion-card class="login-card">
+
+      <ion-card-header>
+        <ion-card-title>Welcome Back</ion-card-title>
+        <ion-card-subtitle>Sign in to continue</ion-card-subtitle>
+      </ion-card-header>
+
+      <ion-card-content>
+
+        <ion-item lines="none" class="input-item">
+          <ion-input
+            type="email"
+            placeholder="Email"
+            [(ngModel)]="email">
+          </ion-input>
+        </ion-item>
+
+        <ion-item lines="none" class="input-item">
+          <ion-input
+            type="password"
+            placeholder="Password"
+            [(ngModel)]="password">
+          </ion-input>
+        </ion-item>
+
+        <ion-button
+          expand="block"
+          class="login-btn"
+          (click)="login()"
+          [disabled]="loading">
+
+          <span *ngIf="!loading">Login</span>
+          <ion-spinner *ngIf="loading" name="crescent"></ion-spinner>
+
+        </ion-button>
+
+        <p class="register-text">
+          Don't have an account?
+          <a routerLink="/register">Register</a>
+        </p>
+
+      </ion-card-content>
+
+    </ion-card>
+
+  </div>
+
+</ion-content>

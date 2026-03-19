@@ -1,17 +1,328 @@
-<ion-header [translucent]="true">
+<ion-header>
   <ion-toolbar>
-    <ion-title>
-      Tab 3
-    </ion-title>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/tab1"></ion-back-button>
+    </ion-buttons>
+
+    <ion-title>Updates</ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button>
+        <ion-icon name="ellipsis-vertical"></ion-icon>
+      </ion-button>
+    </ion-buttons>
   </ion-toolbar>
+
+  <ion-segment mode="ios">
+    <ion-segment-button value="all" content-id="all">
+      <ion-label>All</ion-label>
+    </ion-segment-button>
+
+    <ion-segment-button  value="services" content-id="services">
+      <ion-label>Services</ion-label>
+    </ion-segment-button>
+
+    <ion-segment-button value="offers" content-id="offers">
+      <ion-label>Offers</ion-label>
+    </ion-segment-button>
+  </ion-segment>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 3</ion-title>
-    </ion-toolbar>
-  </ion-header>
 
-  <app-explore-container name="Tab 3 page"></app-explore-container>
+<ion-content mode="ios">
+ <ion-segment-view>
+  <ion-segment-content id="all">
+  <div class="section-title">TODAY</div>
+
+  <ion-card class="update-card">
+    <ion-item lines="none">
+      <ion-icon name="checkmark-circle" slot="start" color="success"></ion-icon>
+
+      <ion-label>
+        <h2>Booking Confirmed</h2>
+        <p>
+          Your professional cleaning service is scheduled for tomorrow at 10:00 AM.
+          Your pro, Sarah, is on the way.
+        </p>
+      </ion-label>
+
+      <span class="time">2m ago</span>
+    </ion-item>
+  </ion-card>
+
+
+  <ion-card class="update-card">
+    <ion-item lines="none">
+      <ion-icon name="time-outline" slot="start" color="primary"></ion-icon>
+
+      <ion-label>
+        <h2>Rate your last service</h2>
+        <p>
+          How was your plumbing repair yesterday? Your feedback helps us improve.
+        </p>
+      </ion-label>
+
+      <span class="time">3h ago</span>
+    </ion-item>
+  </ion-card>
+
+
+  <div class="section-title">YESTERDAY</div>
+
+  <ion-card class="update-card">
+    <ion-item lines="none">
+      <ion-icon name="pricetag-outline" slot="start" color="success"></ion-icon>
+
+      <ion-label>
+        <h2>Weekend Special: 20% Off</h2>
+        <p>
+          Enjoy a major discount on all home maintenance services this weekend.
+          Use code WEEKEND20.
+        </p>
+
+        <ion-button size="small" color="success" class="offer-btn">
+          Claim Offer
+        </ion-button>
+      </ion-label>
+
+      <span class="time">1d ago</span>
+    </ion-item>
+  </ion-card>
+
+
+  <ion-card class="update-card">
+    <ion-item lines="none">
+      <ion-icon name="checkmark-done-outline" slot="start"></ion-icon>
+
+      <ion-label>
+        <h2>Service Completed</h2>
+        <p>
+          The gardening service has been successfully completed. View the summary
+          in your bookings.
+        </p>
+      </ion-label>
+
+      <span class="time">1d ago</span>
+    </ion-item>
+  </ion-card>
+</ion-segment-content>
+
+
+<ion-segment-content id="services" mode="ios">
+  <!-- SERVICES TAB CONTENT -->
+
+<div class="section-title">Recent Activity</div>
+
+<ion-card class="service-card">
+
+  <ion-item lines="none">
+    <div class="icon-box">
+      <ion-icon name="calendar-outline"></ion-icon>
+    </div>
+
+    <ion-label>
+      <div class="title-row">
+        <h2>Booking Confirmed</h2>
+        <span class="time">2h ago</span>
+      </div>
+
+      <p>
+        Your deep house cleaning is scheduled for tomorrow at 10:00 AM.
+        Sarah will be your specialist.
+      </p>
+    </ion-label>
+  </ion-item>
+
+</ion-card>
+
+
+<ion-card class="service-card">
+
+  <ion-item lines="none">
+    <div class="icon-box">
+      <ion-icon name="construct-outline"></ion-icon>
+    </div>
+
+    <ion-label>
+      <div class="title-row">
+        <h2>Rate your last service</h2>
+        <span class="time">5h ago</span>
+      </div>
+
+      <p>
+        How was the plumbing repair yesterday? Your feedback helps us
+        maintain quality standards.
+      </p>
+
+      <ion-button size="small" color="success" class="rate-btn">
+        Rate Now
+      </ion-button>
+    </ion-label>
+  </ion-item>
+
+</ion-card>
+
+
+<ion-card class="service-card">
+
+  <ion-item lines="none">
+    <div class="icon-box">
+      <ion-icon name="checkmark-done-outline"></ion-icon>
+    </div>
+
+    <ion-label>
+      <div class="title-row">
+        <h2>Service Completed</h2>
+        <span class="time">Yesterday</span>
+      </div>
+
+      <p>
+        Garden maintenance and lawn mowing completed successfully at
+        4:30 PM.
+      </p>
+    </ion-label>
+  </ion-item>
+
+</ion-card>
+
+
+<ion-card class="service-card">
+
+  <ion-item lines="none">
+    <div class="icon-box">
+      <ion-icon name="car-outline"></ion-icon>
+    </div>
+
+    <ion-label>
+      <div class="title-row">
+        <h2>Technician Dispatched</h2>
+        <span class="time">2d ago</span>
+      </div>
+
+      <p>
+        Alex is on the way for your electrical inspection.
+        Track their location in the app.
+      </p>
+    </ion-label>
+  </ion-item>
+
+</ion-card> 
+
+</ion-segment-content>
+  <ion-segment-content id="offers" mode="ios">
+
+  <!-- Weekend Special -->
+
+  <ion-card class="offer-banner">
+
+    <div class="discount-badge">20% OFF</div>
+
+    <div class="banner-top">
+      <h4>Special discount</h4>
+      <p>Use HSGFF</p>
+    </div>
+
+    <ion-card-content>
+
+      <div class="title-row">
+        <h2>Weekend Special</h2>
+        <span class="limited">LIMITED TIME</span>
+      </div>
+
+      <p>
+        Enjoy a 20% discount on all premium services this coming weekend.
+        Treat yourself to the best.
+      </p>
+
+      <div class="bottom-row">
+        <span class="expiry">
+          <ion-icon name="time-outline"></ion-icon>
+          Expires in 2 days
+        </span>
+
+        <ion-button size="small" color="success">Claim</ion-button>
+      </div>
+
+    </ion-card-content>
+  </ion-card>
+
+
+  <!-- Refer Friend -->
+
+  <ion-card>
+
+    <ion-item lines="none">
+      <div class="icon-box">
+        <ion-icon name="gift-outline"></ion-icon>
+      </div>
+
+      <ion-label>
+        <h2>Refer a Friend</h2>
+
+        <p>
+          Invite your friends to the app and get $10 credited when they
+          complete their first booking.
+        </p>
+
+        <a class="link">View Details</a>
+      </ion-label>
+    </ion-item>
+
+  </ion-card>
+
+
+  <!-- Flash Sale -->
+
+  <ion-card>
+
+    <div class="flash-header">
+      <span>⚡ FLASH SALE</span>
+      <span>Ends in 04:22:10</span>
+    </div>
+
+    <ion-card-content>
+
+      <h2>15% off Home Cleaning</h2>
+
+      <p>
+        Get your home sparkling clean for less. Valid for all standard
+        cleaning packages booked today.
+      </p>
+
+      <p class="code">Code: CLEAN15</p>
+
+      <div class="flash-actions">
+        <ion-button size="small" color="dark">
+          Book Now
+        </ion-button>
+      </div>
+
+    </ion-card-content>
+
+  </ion-card>
+
+
+  <!-- Welcome Bonus -->
+
+  <ion-card class="bonus-card">
+
+    <ion-item lines="none">
+      <ion-icon name="sparkles-outline" slot="start"></ion-icon>
+
+      <ion-label>
+        <h3>Welcome Back Bonus</h3>
+        <p>
+          We've missed you! Use code BACK5 for a small surprise on
+          your next service.
+        </p>
+      </ion-label>
+
+      <span class="time">1h ago</span>
+    </ion-item>
+
+  </ion-card>
+
+
+    </ion-segment-content>
+</ion-segment-view>
 </ion-content>

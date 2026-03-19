@@ -1,17 +1,85 @@
-<ion-header [translucent]="true">
+<ion-header>
   <ion-toolbar>
-    <ion-title>
-      Tab 2
-    </ion-title>
+    <ion-title>Booking History</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 2</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content>
 
-  <app-explore-container name="Tab 2 page"></app-explore-container>
+  <ion-card *ngFor="let b of bookings" class="booking-card">
+
+    <ion-item lines="none">
+
+      <ion-avatar slot="start">
+        <img [src]="b.img">
+      </ion-avatar>
+
+      <ion-label>
+
+        <div class="title-row">
+
+          <h2>{{b.service}}</h2>
+
+          <span
+            [ngClass]="{
+              'status-completed': b.status==='Completed',
+              'status-cancelled': b.status==='Cancelled'
+            }"
+          >
+            {{b.status}}
+          </span>
+
+        </div>
+
+        <p>{{b.provider}} • ⭐ {{b.rating}}</p>
+
+      </ion-label>
+
+    </ion-item>
+
+
+    <div class="details">
+
+      <div class="row">
+        <ion-icon name="calendar-outline"></ion-icon>
+        <span>{{b.date}}</span>
+      </div>
+
+      <div class="row">
+        <ion-icon name="cash-outline"></ion-icon>
+        <span>₹{{b.price}}</span>
+      </div>
+
+    </div>
+
+
+    <div class="actions">
+
+      <ion-button
+        fill="outline"
+        size="small"
+        *ngIf="b.status==='Completed'"
+      >
+        View Invoice
+      </ion-button>
+
+      <ion-button
+        fill="outline"
+        size="small"
+        *ngIf="b.status==='Cancelled'"
+      >
+        Support
+      </ion-button>
+
+      <ion-button
+        color="success"
+        size="small"
+      >
+        {{ b.status==='Completed' ? 'Re-book' : 'Retry Booking' }}
+      </ion-button>
+
+    </div>
+
+  </ion-card>
+
 </ion-content>

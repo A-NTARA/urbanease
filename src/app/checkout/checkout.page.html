@@ -1,0 +1,124 @@
+<ion-header>
+<ion-toolbar>
+
+<ion-buttons slot="start">
+<ion-back-button defaultHref="/provider"></ion-back-button>
+</ion-buttons>
+
+<ion-title>Checkout</ion-title>
+
+</ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+<div class="section">
+
+<h3>BOOKING SUMMARY</h3>
+
+<ion-card>
+
+<ion-item lines="none">
+
+<ion-avatar slot="start">
+<img src="assets/person5io.jpg">
+</ion-avatar>
+
+<ion-label>
+<h2>{{providerName}}</h2>
+<p class="rating">⭐ 4.9 (124 reviews)</p>
+</ion-label>
+
+</ion-item>
+
+<ion-item lines="none">
+<p>Premium Home Maintenance</p>
+</ion-item>
+
+<ion-item lines="none">
+<p>Friday, Oct 24 • 10:00 AM - 12:00 PM</p>
+</ion-item>
+
+</ion-card>
+
+</div>
+
+
+<div class="section">
+
+<h3>PAYMENT DETAILS</h3>
+
+<ion-card>
+
+<div class="price-row">
+<span>Service Fee</span>
+<span>₹85.00</span>
+</div>
+
+<div class="price-row">
+<span>Taxes (8%)</span>
+<span>₹6.80</span>
+</div>
+
+<div class="price-row">
+<span>Platform Fee</span>
+<span>₹2.50</span>
+</div>
+
+<div class="total-row">
+<span>Total Amount</span>
+<span class="total">₹{{total}}</span>
+</div>
+
+</ion-card>
+
+</div>
+
+
+<div class="section">
+
+<h3>PAY WITH CARD</h3>
+
+<ion-card>
+
+<ion-item>
+<ion-input placeholder="Card Number" type="Number"></ion-input>
+</ion-item>
+
+<ion-item>
+<ion-input placeholder="MM/YY"></ion-input>
+</ion-item>
+
+<ion-item>
+<ion-input placeholder="CVV"></ion-input>
+</ion-item>
+
+</ion-card>
+
+</div>
+
+
+<div class="section">
+
+<h3>ALTERNATIVE PAYMENT METHODS</h3>
+
+<div class="alt-pay">
+
+<ion-button expand="block" fill="outline">
+Net Banking
+</ion-button>
+
+<ion-button expand="block" fill="outline">
+Cash After Service
+</ion-button>
+
+</div>
+
+</div>
+
+
+<ion-button expand="block" color="success" class="pay-btn" routerLink="/tabs/tab1">
+Pay ₹{{total}} & Confirm Booking
+</ion-button>
+
+</ion-content>

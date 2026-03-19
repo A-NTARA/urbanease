@@ -1,0 +1,35 @@
+<ion-header>
+  <ion-toolbar class="header-toolbar">
+    <ion-back-button slot="start" defaultHref="/tabs/tab1"></ion-back-button>
+    <ion-title>Services</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="service-content">
+
+  <div class="services-container">
+
+    <div 
+      class="service-card" 
+      *ngFor="let service of services"
+      (click)="openBooking(service.name)"
+    >
+<div class="img-wrapper">
+    <img [src]="service.img" />
+  </div>
+
+      <div class="service-info">
+        <h2>{{service.name}}</h2>
+        <p>{{service.desc}}</p>
+
+        <div class="service-meta">
+          <span class="rating">⭐ 4.5</span>
+          <span class="price">₹199 onwards</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</ion-content>

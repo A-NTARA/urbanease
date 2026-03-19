@@ -1,0 +1,110 @@
+
+
+.login-content {
+  --background: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0')
+    no-repeat center center / cover;
+  position: relative;
+}
+
+
+.bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.login-wrapper {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.brand {
+  text-align: center;
+  margin-bottom: 25px;
+  color: white;
+}
+
+.brand h1 {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.brand p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+
+.login-card {
+  width: 100%;
+  max-width: 340px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+}
+
+
+
+ion-card-title,
+ion-card-subtitle {
+  text-align: center;
+  color: white;
+}
+
+
+
+.input-item {
+  margin-top: 12px;
+  border-radius: 10px;
+
+  --background: rgba(255, 255, 255, 0.2);
+  --color: white;
+}
+
+ion-input {
+  color: white;
+}
+
+
+
+.login-btn {
+  margin-top: 22px;
+  --border-radius: 10px;
+
+  --background: linear-gradient(135deg, #4f8cff, #6ed0ff);
+  font-weight: 600;
+}
+
+
+ion-spinner {
+  display: block;
+  margin: auto;
+  color: white;
+}
+
+.register-text {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: white;
+}
+
+.register-text a {
+  color: #aee1ff;
+  text-decoration: none;
+  font-weight: 500;
+}

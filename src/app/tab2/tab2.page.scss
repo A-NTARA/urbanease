@@ -1,0 +1,46 @@
+.booking-card{
+margin:16px;
+border-radius:14px;
+padding-bottom:10px;
+}
+
+.title-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.status-completed{
+background:#e7f9ef;
+color:#22c55e;
+padding:3px 8px;
+border-radius:12px;
+font-size:12px;
+}
+
+.status-cancelled{
+background:#fdecec;
+color:#ef4444;
+padding:3px 8px;
+border-radius:12px;
+font-size:12px;
+}
+
+.details{
+padding:0 16px;
+margin-top:5px;
+}
+
+.row{
+display:flex;
+align-items:center;
+gap:6px;
+margin-bottom:6px;
+font-size:14px;
+}
+
+.actions{
+display:flex;
+justify-content:space-between;
+padding:10px 16px;
+}
